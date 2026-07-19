@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎵 Audio Converter - Convert any audio file</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <span class="icon">🎵</span>
+                <h1>Audio<span>Converter</span></h1>
+            </div>
+            <p class="subtitle">Convert audio files instantly • Free & Private</p>
+        </header>
+
+        <!-- Upload Section -->
+        <div class="upload-section">
+            <div class="drop-zone" id="dropZone">
+                <div class="drop-content">
+                    <div class="upload-icon">📁</div>
+                    <p class="drop-text">Drop your audio file here</p>
+                    <p class="drop-hint">or click to browse • MP3, WAV, FLAC, AAC, OGG, M4A</p>
+                </div>
+                <input type="file" id="fileInput" accept=".mp3,.wav,.flac,.aac,.ogg,.m4a,audio/*,video/*" multiple>
+            </div>
+
+            <!-- File List -->
+            <div id="fileList" class="file-list"></div>
+        </div>
+
+        <!-- Settings -->
+        <div class="settings">
+            <div class="settings-row">
+                <div class="setting-group">
+                    <label>Convert to</label>
+                    <select id="formatSelect">
+                        <option value="mp3">🎵 MP3</option>
+                        <option value="wav">🎵 WAV (Lossless)</option>
+                        <option value="flac">🎵 FLAC (Lossless)</option>
+                        <option value="aac">🎵 AAC</option>
+                        <option value="ogg">🎵 OGG</option>
+                        <option value="m4a">🎵 M4A</option>
+                    </select>
+                </div>
+
+                <div class="setting-group">
+                    <label>Quality</label>
+                    <select id="qualitySelect">
+                        <option value="best">✨ Best (320 kbps)</option>
+                        <option value="high" selected>🔥 High (256 kbps)</option>
+                        <option value="medium">📊 Medium (192 kbps)</option>
+                        <option value="low">💾 Low (128 kbps)</option>
+                    </select>
+                </div>
+
+                <div class="setting-group">
+                    <label>Bitrate</label>
+                    <select id="bitrateSelect">
+                        <option value="320k">320 kbps</option>
+                        <option value="256k">256 kbps</option>
+                        <option value="192k" selected>192 kbps</option>
+                        <option value="128k">128 kbps</option>
+                        <option value="64k">64 kbps</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="actions">
+            <button class="btn btn-primary" id="convertBtn" disabled>
+                <span class="btn-icon">⚡</span>
+                Convert
+            </button>
+            <button class="btn btn-secondary" id="clearBtn">
+                <span class="btn-icon">🗑️</span>
+                Clear All
+            </button>
+        </div>
+
+        <!-- Progress -->
+        <div class="progress-container" id="progressContainer" style="display: none;">
+            <div class="progress-info">
+                <span class="progress-text" id="progressText">Converting...</span>
+                <span class="progress-percent" id="progressPercent">0%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+        </div>
+
+        <!-- Status -->
+        <div id="status" class="status"></div>
+
+        <!-- Features -->
+        <div class="features">
+            <div class="feature">
+                <span>🚀</span>
+                <span>Fast conversion</span>
+            </div>
+            <div class="feature">
+                <span>🔒</span>
+                <span>100% private</span>
+            </div>
+            <div class="feature">
+                <span>📦</span>
+                <span>Batch processing</span>
+            </div>
+            <div class="feature">
+                <span>🎯</span>
+                <span>Lossless support</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
